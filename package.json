@@ -1,0 +1,35 @@
+{
+	"name": "pi-auto-graph",
+	"version": "0.1.0",
+	"description": "Charts under numeric tables in pi assistant replies (text, image, or smart)",
+	"type": "module",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/LYWH/pi-auto-graph.git"
+	},
+	"homepage": "https://github.com/LYWH/pi-auto-graph#readme",
+	"bugs": {
+		"url": "https://github.com/LYWH/pi-auto-graph/issues"
+	},
+	"keywords": ["pi-package", "pi-extension", "charts", "tables"],
+	"pi": {
+		"extensions": ["./index.ts"]
+	},
+	"files": ["index.ts", "src", "types", "README.md", "CHANGELOG.md"],
+	"engines": {
+		"node": ">=20"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-agent-core": "*",
+		"@earendil-works/pi-ai": "*",
+		"@earendil-works/pi-coding-agent": "*",
+		"@earendil-works/pi-tui": "*"
+	},
+	"optionalDependencies": {
+		"@resvg/resvg-js": "^2.6.2"
+	},
+	"scripts": {
+		"test": "bun test/selftest.ts"
+	}
+}
