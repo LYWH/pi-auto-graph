@@ -23,23 +23,8 @@ So the package ships three modes:
 
 ## Install
 
-Try without saving:
-
 ```bash
-pi -e ./extensions/pi-auto-graph
-```
-
-Install as a local package (from the repository root):
-
-```bash
-pi install ./extensions/pi-auto-graph
-```
-
-Enable image rendering (optional; `text` and `smart` data paths work without it):
-
-```bash
-cd extensions/pi-auto-graph
-npm install            # pulls the optional @resvg/resvg-js rasterizer
+pi install git:github.com/LYWH/pi-auto-graph
 ```
 
 `smart` uses the session model unless a judge model is configured.
